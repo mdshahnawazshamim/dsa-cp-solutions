@@ -18,3 +18,10 @@ Definition: Generating all the solutions using recursion.
     - block state (go back and look for other paths)
     - Outside/Solution (go back and look for other paths)
   - Repeat until you reach the start point.
+
+## Steps to write backtracking
+- Decide parameters
+- Choices/Sub-problems at each step
+- Return Type
+
+
