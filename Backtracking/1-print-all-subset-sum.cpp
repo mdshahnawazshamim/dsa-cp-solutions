@@ -16,3 +16,4 @@ void printAll(vector<int> v, int N)
 {
   SubsetSum(0, 0, v, N);
 }
+// TC : 2^N
