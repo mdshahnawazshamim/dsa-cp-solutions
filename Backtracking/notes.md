@@ -36,7 +36,7 @@ fun(parameter)
         return;
     }
 
-    for (all choices)
+    for (all choices) // if we are changing the reference parameters
     {
         // Make changes in reference parameters
 
