@@ -25,3 +25,32 @@ Definition: Generating all the solutions using recursion.
 - Return Type
 
 
+## General Backtracking Code
+
+```cpp
+fun(parameter)
+{
+    if (reached_solution)
+    {
+        // Do something
+        return;
+    }
+
+    for (all choices)
+    {
+        // Make changes in reference parameters
+
+        function_call();
+
+        // Undo changes in reference parameters
+    }
+
+    return;
+}
+```
+
+### Core Idea
+
+1. **Choose** – Make a change.
+2. **Explore** – Make a recursive call.
+3. **Unchoose** – Undo the change (Backtrack).
