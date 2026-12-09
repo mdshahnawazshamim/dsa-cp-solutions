@@ -45,3 +45,5 @@ class Solution {
 
     }
 };
+
+// TC: 4^(rows * cols)
