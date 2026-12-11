@@ -1,3 +1,29 @@
+# My Notes
+1. In recursion, solving a same sub-problem again and again leads to "Overlapping Subproblems" 
+
+   - optimize
+      - solving a sub-problem 1st time : solve and store
+      - solving a sub-problem 2nd & more time : Re-use
+   - Above optimization is called Dynamic programming
+   - We apply DP if subproblems are overlapping, if subproblems are not overlapping, we can still apply DP, but it wouldn't optimize.
+
+2. We store our sub-problems in DP-Table(generally arrays/hashmaps)
+3. DP-State: Which sub-problem we are storing at a particular index.
+4. DP-TC: Number of unique sub-problems * time taken for each.
+5. DP-SC: Table size + Max stack size.
+7. Whenever we want to solve a problem by DP
+   - 1st try with recursion, if in recursive code there is overlapping subproblems then apply DP.
+   - create DP table and initialize it(if required).
+   - write the recursive code with optimization (where you are solving the problem for the 1st or 2nd time)
+8. DP code can be written in two ways
+   - Recursive code
+   - Iterative code
+9. DP-Expression: Solve a state with smaller state (Iterative DP).
+10. Space optimization in DP Iterative:
+    - Neglect states which wouldn't be used in future.
+    - Only states which are used store them
+
+
 # Dynamic Programming (DP) - A Simple & Complete Guide
 
 Dynamic Programming (DP) sounds scary, but it is actually a very simple idea. Think of it as **"smart recursion"** or **"remembering past answers so you don't have to do the same work twice."**
