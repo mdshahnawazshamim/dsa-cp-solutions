@@ -21,7 +21,7 @@ Definition: Generating all the solutions using recursion.
 
 ## Steps to write backtracking
 - Decide parameters
-- Choices/Sub-problems at each step
+- Choices/Sub-problems at each step(In backtracking choices can be based on elements or position)
 - Return Type
 
 
@@ -54,3 +54,4 @@ fun(parameter)
 1. **Choose** – Make a change.
 2. **Explore** – Make a recursive call.
 3. **Unchoose** – Undo the change (Backtrack).
+
