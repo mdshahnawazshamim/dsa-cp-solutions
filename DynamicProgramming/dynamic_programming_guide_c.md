@@ -23,6 +23,20 @@
     - Neglect states which wouldn't be used in future.
     - Only states which are used store them
 
+11. Steps to solve a problem
+    - 1. Define your function()
+      2. Choose either top-down or bottom-up
+      3. Recursion or backtracking
+      4. If Overlapping:
+         -  Recursive code : Assumption, main logic, Base condition
+         -  DP code:
+            - DP table
+            - DP state
+            - Modify recursive code
+            - Answer call
+            - TC & SC
+           
+
 
 # Dynamic Programming (DP) - A Simple & Complete Guide
 
