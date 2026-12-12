@@ -30,11 +30,11 @@
       4. If Overlapping:
          -  Recursive code : Assumption, main logic, Base condition
          -  DP code:
-            - DP table
-            - DP state
+            - DP table : Arrays(preferred when continuous calls), hash map
+            - DP state : Subproblem we store in a cell of table
             - Modify recursive code
             - Answer call
-            - TC & SC
+            - TC(no. of subproblems * time for each) & SC
            
 
 
